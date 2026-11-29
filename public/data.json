@@ -10503,7 +10503,7 @@
             "grade": 2024,
             "codeforces_handle": "damor",
             "rating": 804,
-            "problem_total": 757,
+            "problem_total": 760,
             "contest_total": 2,
             "contest_info": [
                 {
@@ -12256,7 +12256,7 @@
             "grade": 2024,
             "codeforces_handle": "ToffeeSG",
             "rating": 1299,
-            "problem_total": 308,
+            "problem_total": 310,
             "contest_total": 13,
             "contest_info": [
                 {
@@ -12566,5 +12566,5 @@
             "contest_total": 0
         }
     },
-    "update_time": "2026-11-29 08:26:08"
+    "update_time": "2026-11-29 16:36:27"
 }
