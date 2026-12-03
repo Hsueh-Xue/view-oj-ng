@@ -10503,7 +10503,7 @@
             "grade": 2024,
             "codeforces_handle": "damor",
             "rating": 804,
-            "problem_total": 763,
+            "problem_total": 766,
             "contest_total": 2,
             "contest_info": [
                 {
@@ -10531,7 +10531,7 @@
             "grade": 2024,
             "codeforces_handle": "Tsq2",
             "rating": 1548,
-            "problem_total": 438,
+            "problem_total": 443,
             "contest_info": [
                 {
                     "contest_id": 2044,
@@ -12566,5 +12566,5 @@
             "contest_total": 0
         }
     },
-    "update_time": "2026-12-02 16:44:32"
+    "update_time": "2026-12-03 19:16:21"
 }
