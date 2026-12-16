@@ -10531,7 +10531,7 @@
             "grade": 2024,
             "codeforces_handle": "Tsq2",
             "rating": 1548,
-            "problem_total": 463,
+            "problem_total": 467,
             "contest_info": [
                 {
                     "contest_id": 2044,
@@ -10766,9 +10766,18 @@
                     "rating_update_time_seconds": 1789234500,
                     "old_rating": 1499,
                     "new_rating": 1548
+                },
+                {
+                    "contest_id": 2297,
+                    "contest_name": "Codeforces Round 1141 (Div. 2)",
+                    "handle": "Tsq2",
+                    "rank": 1722,
+                    "rating_update_time_seconds": 1797352500,
+                    "old_rating": 1548,
+                    "new_rating": 1548
                 }
             ],
-            "contest_total": 26
+            "contest_total": 27
         },
         "尚怡廷": {
             "name": "尚怡廷",
@@ -12566,5 +12575,5 @@
             "contest_total": 0
         }
     },
-    "update_time": "2026-12-15 12:55:46"
+    "update_time": "2026-12-16 09:01:12"
 }
