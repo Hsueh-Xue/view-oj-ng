@@ -10503,7 +10503,7 @@
             "grade": 2024,
             "codeforces_handle": "damor",
             "rating": 804,
-            "problem_total": 770,
+            "problem_total": 773,
             "contest_total": 2,
             "contest_info": [
                 {
@@ -11559,7 +11559,7 @@
             "grade": 2024,
             "codeforces_handle": "R_coder2055",
             "rating": 1401,
-            "problem_total": 699,
+            "problem_total": 700,
             "contest_total": 20,
             "contest_info": [
                 {
@@ -12265,7 +12265,7 @@
             "grade": 2024,
             "codeforces_handle": "ToffeeSG",
             "rating": 1299,
-            "problem_total": 318,
+            "problem_total": 319,
             "contest_total": 13,
             "contest_info": [
                 {
@@ -12575,5 +12575,5 @@
             "contest_total": 0
         }
     },
-    "update_time": "2026-12-18 16:01:20"
+    "update_time": "2026-12-18 22:57:21"
 }
