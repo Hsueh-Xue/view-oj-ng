@@ -1601,11 +1601,20 @@
                     "rating_update_time_seconds": 1797960900,
                     "old_rating": 1588,
                     "new_rating": 1866
+                },
+                {
+                    "contest_id": 2300,
+                    "contest_name": "Codeforces Round 1144 (Div. 2)",
+                    "handle": "EdGrass",
+                    "rank": 648,
+                    "rating_update_time_seconds": 1798303500,
+                    "old_rating": 1866,
+                    "new_rating": 1858
                 }
             ],
-            "rating": 1866,
-            "problem_total": 1416,
-            "contest_total": 97
+            "rating": 1858,
+            "problem_total": 1421,
+            "contest_total": 98
         },
         "邵茹怡": {
             "name": "邵茹怡",
@@ -12584,5 +12593,5 @@
             "contest_total": 0
         }
     },
-    "update_time": "2026-12-27 00:13:05"
+    "update_time": "2026-12-27 04:46:05"
 }
