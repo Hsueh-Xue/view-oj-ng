@@ -1610,11 +1610,20 @@
                     "rating_update_time_seconds": 1798303500,
                     "old_rating": 1866,
                     "new_rating": 1858
+                },
+                {
+                    "contest_id": 2301,
+                    "contest_name": "Good Bye 2026",
+                    "handle": "EdGrass",
+                    "rank": 5198,
+                    "rating_update_time_seconds": 1798565700,
+                    "old_rating": 1858,
+                    "new_rating": 1737
                 }
             ],
-            "rating": 1858,
-            "problem_total": 1421,
-            "contest_total": 98
+            "rating": 1737,
+            "problem_total": 1424,
+            "contest_total": 99
         },
         "邵茹怡": {
             "name": "邵茹怡",
@@ -8815,9 +8824,9 @@
             "name": "冷题名",
             "grade": 2024,
             "codeforces_handle": "Zero.2",
-            "rating": 1605,
-            "problem_total": 791,
-            "contest_total": 59,
+            "rating": 1593,
+            "problem_total": 795,
+            "contest_total": 60,
             "contest_info": [
                 {
                     "contest_id": 2055,
@@ -9349,6 +9358,15 @@
                     "rating_update_time_seconds": 1790355000,
                     "old_rating": 1700,
                     "new_rating": 1605
+                },
+                {
+                    "contest_id": 2301,
+                    "contest_name": "Good Bye 2026",
+                    "handle": "Zero.2",
+                    "rank": 3067,
+                    "rating_update_time_seconds": 1798565700,
+                    "old_rating": 1605,
+                    "new_rating": 1593
                 }
             ]
         },
@@ -12593,5 +12611,5 @@
             "contest_total": 0
         }
     },
-    "update_time": "2026-12-30 01:06:55"
+    "update_time": "2026-12-30 07:25:26"
 }
